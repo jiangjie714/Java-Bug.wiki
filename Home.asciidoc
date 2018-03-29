@@ -1,0 +1,2 @@
+Welcome to the Java-Bug wiki!
+java 开发中遇的问题 小小的总结
